@@ -43,6 +43,10 @@
   "seen": "2026-11-11",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f8fd0f56b3e540d3/renderimage_0.png"
  },
+ "CID_184_Athena_Commando_M_DurrburgerWorker": {
+  "seen": "2026-11-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4695c469a02a84b6/renderimage_0.png"
+ },
  "CID_190_Athena_Commando_M_StreetRacerWhite": {
   "seen": "2026-11-10",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7ccd2ae98e75250e/renderimage_0.png"
@@ -219,6 +223,10 @@
   "seen": "2026-11-17",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d416004a362af80a/renderimage_1.png"
  },
+ "CID_815_Athena_Commando_F_DurrburgerHero": {
+  "seen": "2026-11-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ef5f17376bd314e8/renderimage_0.png"
+ },
  "CID_827_Athena_Commando_M_MultibotStealth": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d5235097a4fd8fcc/renderimage_0.png"
@@ -375,6 +383,10 @@
   "seen": "2026-11-10",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/40b9ad9c5bfe9834/renderimage_0.png"
  },
+ "CID_A_453_Athena_Commando_F_FuzzyBearSummer": {
+  "seen": "2026-11-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bfab08ebbd35ec75/renderimage_0.png"
+ },
  "Character_ArcticBreeze": {
   "seen": "2026-11-09",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8abc850d37063f50/renderimage_0.png"
@@ -406,6 +418,14 @@
  "Character_BeetTread": {
   "seen": "2026-11-09",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ea551fbb2ba3f67d/renderimage_0.png"
+ },
+ "Character_BerryTartBrunt": {
+  "seen": "2026-11-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/eb1b16827a413dcc/renderimage_0.png"
+ },
+ "Character_BerryTartRiver": {
+  "seen": "2026-11-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e174326d6ad861d9/renderimage_0.png"
  },
  "Character_BiomeHose": {
   "seen": "2026-11-07",
