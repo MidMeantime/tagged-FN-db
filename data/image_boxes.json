@@ -989,6 +989,12 @@
   0.7451,
   0.959
  ],
+ "https://fortnite-api.com/images/cosmetics/br/character_cedarhaze/featured.png": [
+  0.3242,
+  0.0928,
+  0.7861,
+  0.9375
+ ],
  "https://fortnite-api.com/images/cosmetics/br/character_cephalochef/featured.png": [
   0.2979,
   0.0234,
@@ -2303,6 +2309,12 @@
   0.7979,
   0.9521
  ],
+ "https://fortnite-api.com/images/cosmetics/br/character_fatalblow/featured.png": [
+  0.3887,
+  0.0391,
+  0.79,
+  0.9199
+ ],
  "https://fortnite-api.com/images/cosmetics/br/character_faunapike/featured.png": [
   0.3428,
   0.0342,
@@ -3310,6 +3322,12 @@
   0.0518,
   0.7998,
   0.9541
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/featured.png": [
+  0.291,
+  0.0391,
+  0.7666,
+  0.9229
  ],
  "https://fortnite-api.com/images/cosmetics/br/character_heavyroar/featured.png": [
   0.3174,
@@ -6617,6 +6635,12 @@
   0.8193,
   0.9219
  ],
+ "https://fortnite-api.com/images/cosmetics/br/character_sideswipe/featured.png": [
+  0.3564,
+  0.0615,
+  0.7979,
+  0.9277
+ ],
  "https://fortnite-api.com/images/cosmetics/br/character_silencer/featured.png": [
   0.3232,
   0.0596,
@@ -6910,6 +6934,12 @@
   0.0469,
   0.79,
   0.9326
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/character_softcrease/featured.png": [
+  0.2656,
+  0.0264,
+  0.7617,
+  0.9268
  ],
  "https://fortnite-api.com/images/cosmetics/br/character_soilblend_haunt/featured.png": [
   0.333,
@@ -7960,6 +7990,12 @@
   0.042,
   0.8047,
   0.9473
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/character_toteyurt/featured.png": [
+  0.3301,
+  0.0537,
+  0.7998,
+  0.916
  ],
  "https://fortnite-api.com/images/cosmetics/br/character_toxicstorm/featured.png": [
   0.3486,
@@ -17285,6 +17321,12 @@
   0.7231,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/02885bffea9065fd/renderimage_0.png": [
+  0.3018,
+  0.0312,
+  0.957,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0375ffd47fd0eb3f/renderimage_0.png": [
   0.2139,
   0.001,
@@ -17313,6 +17355,12 @@
   0.2056,
   0.0151,
   0.7197,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/07a9e6b60dd95de6/renderimage_0.png": [
+  0.3018,
+  0.0342,
+  0.957,
   1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/084b2ed615adaca9/renderimage_0.png": [
@@ -17405,11 +17453,23 @@
   0.6992,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/130ba48618dc4d4f/renderimage_0.png": [
+  0.189,
+  0.0034,
+  0.8018,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/13297bf88524241e/renderimage_0.png": [
   0.2197,
   0.0322,
   0.8145,
   0.9878
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1344309afd1cb2f2/renderimage_0.png": [
+  0.1963,
+  0.0,
+  0.8047,
+  1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/154d21f1d07150f6/renderimage_0.png": [
   0.2891,
@@ -17429,6 +17489,12 @@
   0.8193,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/17420698519fa259/renderimage_0.png": [
+  0.2266,
+  0.0098,
+  0.7666,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1757a21ea66c7bf6/renderimage_0.png": [
   0.2769,
   0.0229,
@@ -17440,6 +17506,12 @@
   0.001,
   0.9287,
   0.8916
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/19a8f5e465706462/renderimage_0.png": [
+  0.0264,
+  0.0156,
+  0.96,
+  1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1a6c8c8dff79dce3/renderimage_0.png": [
   0.0,
@@ -17488,6 +17560,12 @@
   0.0244,
   0.6943,
   0.9912
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/219b2c9f1995bcfb/renderimage_0.png": [
+  0.0264,
+  0.0156,
+  0.96,
+  1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/21b2fe889f5abb07/renderimage_0.png": [
   0.0,
@@ -17573,10 +17651,22 @@
   0.7031,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/27ce2c7f571ec5c4/renderimage_0.png": [
+  0.0264,
+  0.0156,
+  0.96,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/289b8999a42873ae/renderimage_0.png": [
   0.1719,
   0.0181,
   1.0,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/28b4be719200da15/renderimage_0.png": [
+  0.0264,
+  0.0244,
+  0.959,
   1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2a40ac0323d7937d/renderimage_0.png": [
@@ -17668,6 +17758,12 @@
   0.0303,
   0.894,
   0.8823
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/34493a5cb5ffdc12/renderimage_0.png": [
+  0.0264,
+  0.0156,
+  0.96,
+  1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/36ea7648078f258f/renderimage_0.png": [
   0.2764,
@@ -17837,10 +17933,22 @@
   0.8418,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4910f42b893dbcd5/renderimage_0.png": [
+  0.0264,
+  0.0244,
+  0.959,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4a4d77bec5febd87/renderimage_0.png": [
   0.2178,
   0.083,
   0.7754,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4c8cae9f160e36a3/renderimage_0.png": [
+  0.3018,
+  0.0332,
+  0.957,
   1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4d691454db5a68f6/renderimage_0.png": [
@@ -17853,6 +17961,12 @@
   0.2812,
   0.0254,
   0.7148,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4d7edabf8d55d896/renderimage_0.png": [
+  0.1416,
+  0.0361,
+  0.7803,
   1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4ddcf75897ac58a1/renderimage_0.png": [
@@ -17939,6 +18053,12 @@
   0.6807,
   0.9282
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5c9b85fdc4125ad4/renderimage_0.png": [
+  0.2217,
+  0.001,
+  0.9014,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5da02b98b3a6ffe8/renderimage_0.png": [
   0.2773,
   0.1035,
@@ -17962,6 +18082,12 @@
   0.0605,
   0.6211,
   0.9561
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5f54913863d2cb99/renderimage_0.png": [
+  0.2974,
+  0.0332,
+  0.7231,
+  0.9756
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/604d8759ecbd868f/renderimage_0.png": [
   0.2441,
@@ -18052,6 +18178,12 @@
   0.02,
   0.7437,
   0.9224
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6f4387021be93116/renderimage_0.png": [
+  0.249,
+  0.0186,
+  0.6621,
+  1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6f77d292c88fe86c/renderimage_0.png": [
   0.2842,
@@ -18299,6 +18431,12 @@
   0.7051,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8dc3c138c9b913f4/renderimage_0.png": [
+  0.249,
+  0.0186,
+  0.6621,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8e2c8ce413bc4451/renderimage_0.png": [
   0.0112,
   0.0776,
@@ -18449,6 +18587,12 @@
   0.6553,
   0.9531
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9e4bfa04ff02af99/renderimage_0.png": [
+  0.0312,
+  0.0244,
+  0.9219,
+  0.751
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9e896eaed919c567/renderimage_0.png": [
   0.3213,
   0.0361,
@@ -18491,6 +18635,12 @@
   0.7524,
   0.9824
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a6f56288c012ea60/renderimage_0.png": [
+  0.2568,
+  0.0107,
+  0.7139,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a7bb333baa16b9c5/renderimage_0.png": [
   0.2881,
   0.0156,
@@ -18526,6 +18676,12 @@
   0.0059,
   0.6763,
   0.9053
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/adc8abe727d8d144/renderimage_0.png": [
+  0.0264,
+  0.0244,
+  0.959,
+  1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af5b42592666b607/renderimage_0.png": [
   0.1489,
@@ -18773,6 +18929,12 @@
   0.7139,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cc41acdb0313c730/renderimage_0.png": [
+  0.3433,
+  0.0308,
+  0.6562,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ccbd86e9b3073761/renderimage_1.png": [
   0.3252,
   0.0303,
@@ -18869,6 +19031,12 @@
   0.6699,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d7513d8441af6ea5/renderimage_0.png": [
+  0.3018,
+  0.0332,
+  0.957,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d86de38fdf79719c/renderimage_0.png": [
   0.3481,
   0.0259,
@@ -18897,6 +19065,12 @@
   0.2549,
   0.0078,
   0.7832,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dce4f307232b68b3/renderimage_0.png": [
+  0.1582,
+  0.0371,
+  0.833,
   1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dd3c674a13a269d2/renderimage_0.png": [
@@ -19013,6 +19187,12 @@
   0.7041,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ec24d33d3c70f49e/renderimage_0.png": [
+  0.1631,
+  0.0547,
+  0.8569,
+  0.9229
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ed3ce7c575dea3b3/renderimage_0.png": [
   0.3096,
   0.0889,
@@ -19109,6 +19289,12 @@
   0.7256,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f2cb15534c6b0d52/renderimage_0.png": [
+  0.2402,
+  0.041,
+  0.8037,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f3c326f782a2da2a/renderimage_0.png": [
   0.1748,
   0.0273,
@@ -19151,6 +19337,12 @@
   0.6816,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f82aeeecb9806e1d/renderimage_0.png": [
+  0.2324,
+  0.0098,
+  0.7666,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f8fd0f56b3e540d3/renderimage_0.png": [
   0.0,
   0.0,
@@ -19175,6 +19367,18 @@
   0.7266,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fa581194eadb2d5d/renderimage_0.png": [
+  0.3018,
+  0.041,
+  0.957,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fbaed1f0054d8024/renderimage_0.png": [
+  0.249,
+  0.0186,
+  0.6621,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fc130c4f50f83949/renderimage_0.png": [
   0.3145,
   0.0801,
@@ -19193,10 +19397,22 @@
   0.7246,
   1.0
  ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fd756f89e6595f8a/renderimage_0.png": [
+  0.249,
+  0.0186,
+  0.6621,
+  1.0
+ ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fd8f33f9438fa7a2/renderimage_0.png": [
   0.2305,
   0.0156,
   0.7402,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fd97da8ece90bc8e/renderimage_0.png": [
+  0.0264,
+  0.0244,
+  0.959,
   1.0
  ],
  "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fddb66c0e26e5988/renderimage_0.png": [
@@ -19209,6 +19425,12 @@
   0.1504,
   0.0,
   1.0,
+  1.0
+ ],
+ "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ff5d7c8700472b27/renderimage_0.png": [
+  0.249,
+  0.0186,
+  0.6621,
   1.0
  ]
 }
