@@ -19,6 +19,10 @@
   "seen": "2026-11-27",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c88c117882451460/renderimage_0.png"
  },
+ "CID_069_Athena_Commando_F_PinkBear": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6ea20ea38ba0830a/renderimage_0.png"
+ },
  "CID_070_Athena_Commando_M_Cupid": {
   "seen": "2026-11-20",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bf81ee70e2f6f491/renderimage_0.png"
@@ -122,6 +126,10 @@
  "CID_274_Athena_Commando_M_Feathers": {
   "seen": "2026-11-09",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c71c4d7782f44e28/renderimage_0.png"
+ },
+ "CID_301_Athena_Commando_M_Rhino": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/eb249d80b943fe2b/renderimage_0.png"
  },
  "CID_315_Athena_Commando_M_TeriyakiFish": {
   "seen": "2026-11-06",
@@ -787,6 +795,10 @@
   "seen": "2026-11-26",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5c9b85fdc4125ad4/renderimage_0.png"
  },
+ "CID_A_466_Athena_Commando_F_Chaos": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a8f51796e048bacf/renderimage_0.png"
+ },
  "Character_AccentWall": {
   "seen": "2026-11-23",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/79ed4afe5d6b75c8/renderimage_0.png"
@@ -794,6 +806,10 @@
  "Character_AgarBelly": {
   "seen": "2026-11-25",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/54ef0d67a0ad0b49/renderimage_0.png"
+ },
+ "Character_AgedChasm": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e93c5041df2823a5/renderimage_0.png"
  },
  "Character_Amour": {
   "seen": "2026-12-02",
@@ -891,6 +907,14 @@
   "seen": "2026-11-08",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7dada1d37dd74140/renderimage_0.png"
  },
+ "Character_BraveBuild": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aa3b9daa7edff9ec/renderimage_0.png"
+ },
+ "Character_BraveBuildSuper": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ba2284178b634d80/renderimage_0.png"
+ },
  "Character_BrawnGraze": {
   "seen": "2026-11-23",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e0d3aa8a4b4fd173/renderimage_0.png"
@@ -935,6 +959,10 @@
   "seen": "2026-11-27",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8082b5afdfb3707c/renderimage_0.png"
  },
+ "Character_CashmereScarf": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af25de4d6dc1db2a/renderimage_0.png"
+ },
  "Character_CataclysmTower": {
   "seen": "2026-11-09",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/761140325193bbc5/renderimage_0.png"
@@ -954,6 +982,10 @@
  "Character_ChicleVeil": {
   "seen": "2026-11-28",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/28849f83743c9a1a/renderimage_0.png"
+ },
+ "Character_ChiliAbide": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d74f312d1fe7ac7a/renderimage_0.png"
  },
  "Character_ChiveFlake": {
   "seen": "2026-11-06",
@@ -1054,6 +1086,10 @@
  "Character_EarPsych": {
   "seen": "2026-11-25",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c3142fbc28819af4/renderimage_0.png"
+ },
+ "Character_EchoNyx": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/02b0c1cd67acd672/renderimage_0.png"
  },
  "Character_ElegantHeist": {
   "seen": "2026-11-16",
@@ -1191,6 +1227,10 @@
   "seen": "2026-11-29",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a3f2ea548f20ab4f/renderimage_0.png"
  },
+ "Character_HeavyRoar": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dfdd38674f339fb6/renderimage_0.png"
+ },
  "Character_HeistSleek": {
   "seen": "2026-11-09",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/63e847f599c79853/renderimage_0.png"
@@ -1259,6 +1299,10 @@
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b5e1ed05c979c25d/renderimage_0.png"
  },
+ "Character_LeatherKey": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c345a2346bb9a775/renderimage_0.png"
+ },
  "Character_LexaBlitz": {
   "seen": "2026-11-30",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/34ebbf209aea7f3e/renderimage_0.png"
@@ -1295,6 +1339,10 @@
   "seen": "2026-11-24",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/da671bb21d3d0ae0/renderimage_0.png"
  },
+ "Character_MaltBurger": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c846ed5ae55bff56/renderimage_0.png"
+ },
  "Character_MarchTreatBay": {
   "seen": "2026-11-26",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1344309afd1cb2f2/renderimage_0.png"
@@ -1302,6 +1350,10 @@
  "Character_MarchTreatCup": {
   "seen": "2026-11-26",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/130ba48618dc4d4f/renderimage_0.png"
+ },
+ "Character_MasalaRail": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2d032db7aa8e0160/renderimage_0.png"
  },
  "Character_MatteDecoy": {
   "seen": "2026-11-30",
@@ -1567,6 +1619,10 @@
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c00b6d762fc16e7c/renderimage_0.png"
  },
+ "Character_SeleneDonna": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/11696a9bc90019c1/renderimage_0.png"
+ },
  "Character_SequinPie": {
   "seen": "2026-11-09",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9b247967f3707d01/renderimage_0.png"
@@ -1774,6 +1830,10 @@
  "Character_TechSpeeder": {
   "seen": "2026-11-23",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/33b7d8d13903ec07/renderimage_0.png"
+ },
+ "Character_TechnoAwaken": {
+  "seen": "2026-12-04",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6cd7294f3b2a3cd7/renderimage_0.png"
  },
  "Character_TerrierCure": {
   "seen": "2026-11-22",
