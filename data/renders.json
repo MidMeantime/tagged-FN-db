@@ -407,6 +407,10 @@
   "seen": "2026-12-07",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/62a9348e89c1d158/renderimage_0.png"
  },
+ "CID_658_Athena_Commando_F_ToyMonkey": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1bb4fc9cd1cc222e/renderimage_1.png"
+ },
  "CID_659_Athena_Commando_M_MrIceGuy": {
   "seen": "2026-12-02",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cd554bb00e57a969/renderimage_0.png"
@@ -546,6 +550,10 @@
  "CID_802_Athena_Commando_F_HeartBreaker": {
   "seen": "2026-11-27",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fad475409d7eeb63/renderimage_0.png"
+ },
+ "CID_803_Athena_Commando_F_SharkSuit": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3c9ea99449ef48d3/renderimage_0.png"
  },
  "CID_804_Athena_Commando_M_SharkSuit": {
   "seen": "2026-11-17",
@@ -1127,6 +1135,10 @@
   "seen": "2026-11-27",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8082b5afdfb3707c/renderimage_0.png"
  },
+ "Character_CaneAxl": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5f115f3a70de5e32/renderimage_0.png"
+ },
  "Character_CashmereScarf": {
   "seen": "2026-12-04",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af25de4d6dc1db2a/renderimage_0.png"
@@ -1207,6 +1219,10 @@
   "seen": "2026-11-30",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4a0245519e8b12cd/renderimage_0.png"
  },
+ "Character_CurbRestore": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/32344061a651720c/renderimage_0.png"
+ },
  "Character_CyberMittHomer": {
   "seen": "2026-11-20",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f9aa4ad01d04e230/renderimage_0.png"
@@ -1275,6 +1291,14 @@
   "seen": "2026-11-16",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aa0cb8d0245ec0e7/renderimage_0.png"
  },
+ "Character_EssayViewMyth": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ea59b7f5a9f2fbd8/renderimage_0.png"
+ },
+ "Character_EssayViewPier": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fb976eba10e20fbc/renderimage_0.png"
+ },
  "Character_EvokeFind": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bea812d9c3dee4d2/renderimage_0.png"
@@ -1290,6 +1314,10 @@
  "Character_FairyMochi": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5a62c7f439961b9b/renderimage_0.png"
+ },
+ "Character_FamilyPoll": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d61f8369c8b11774/renderimage_0.png"
  },
  "Character_FashionFeline": {
   "seen": "2026-11-29",
@@ -1322,6 +1350,10 @@
  "Character_Firework": {
   "seen": "2026-11-10",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/39de3471fbf927a9/renderimage_0.png"
+ },
+ "Character_FlakeSlide": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b24d75cc169d92cd/renderimage_0.png"
  },
  "Character_FlamingoCountry": {
   "seen": "2026-11-24",
@@ -1543,6 +1575,10 @@
   "seen": "2026-11-07",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4f2eb21b6ddc6c6c/renderimage_0.png"
  },
+ "Character_LunarGum": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5cf63b9101a3b83b/renderimage_0.png"
+ },
  "Character_MallardVantage": {
   "seen": "2026-11-24",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/da671bb21d3d0ae0/renderimage_0.png"
@@ -1678,6 +1714,10 @@
  "Character_OutletVerve": {
   "seen": "2026-11-12",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ee70aec3cbc9713d/renderimage_0.png"
+ },
+ "Character_OutlineLove": {
+  "seen": "2026-12-09",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5876283cd09ea5b0/renderimage_0.png"
  },
  "Character_OzoneCredit": {
   "seen": "2026-12-08",
