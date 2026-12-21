@@ -31,6 +31,14 @@
   "seen": "2026-11-27",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c88c117882451460/renderimage_0.png"
  },
+ "CID_045_Athena_Commando_M_HolidaySweater": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1ac782106829d49d/renderimage_0.png"
+ },
+ "CID_046_Athena_Commando_F_HolidaySweater": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8903690035e4a9f6/renderimage_0.png"
+ },
  "CID_050_Athena_Commando_M_HolidayNutcracker": {
   "seen": "2026-12-17",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b3e6c75e6fee879d/renderimage_0.png"
@@ -274,6 +282,10 @@
  "CID_310_Athena_Commando_F_StreetGoth": {
   "seen": "2026-12-08",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7e39c504f8e3a3b4/renderimage_0.png"
+ },
+ "CID_314_Athena_Commando_M_Krampus": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8c522608d80a7e1b/renderimage_0.png"
  },
  "CID_315_Athena_Commando_M_TeriyakiFish": {
   "seen": "2026-11-06",
@@ -539,6 +551,10 @@
   "seen": "2026-12-19",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6d75b5109deb6110/renderimage_0.png"
  },
+ "CID_630_Athena_Commando_M_Kane": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/10ca3075885749a2/renderimage_0.png"
+ },
  "CID_638_Athena_Commando_M_NeonAnimal": {
   "seen": "2026-12-05",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2e3a52b3985934b9/renderimage_0.png"
@@ -550,6 +566,10 @@
  "CID_640_Athena_Commando_M_TacticalBear": {
   "seen": "2026-12-07",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f67928f207e08f04/renderimage_0.png"
+ },
+ "CID_646_Athena_Commando_F_ElfAttack": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/81583cecbe1e20a4/renderimage_0.png"
  },
  "CID_647_Athena_Commando_F_WingedFury": {
   "seen": "2026-11-27",
@@ -1111,6 +1131,10 @@
   "seen": "2026-11-28",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fc4ac34447346b7c/renderimage_0.png"
  },
+ "CID_A_319_Athena_Commando_F_Peppermint": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d4c241ccecc8ec71/renderimage_0.png"
+ },
  "CID_A_323_Athena_Commando_M_BananaWinter": {
   "seen": "2026-12-20",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c0ab221a787c174a/renderimage_0.png"
@@ -1663,6 +1687,10 @@
   "seen": "2026-12-13",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/88e3db7900873537/renderimage_0.png"
  },
+ "Character_FineDining": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/89c1862cfe8bf2cc/renderimage_0.png"
+ },
  "Character_Firework": {
   "seen": "2026-11-10",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/39de3471fbf927a9/renderimage_0.png"
@@ -1867,6 +1895,10 @@
   "seen": "2026-12-05",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dd6d6942716a9d7f/renderimage_0.png"
  },
+ "Character_IslandDepth": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/03d3c528812d9c17/renderimage_0.png"
+ },
  "Character_IvyStub": {
   "seen": "2026-11-24",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/25cfbdc2d75e35e0/renderimage_0.png"
@@ -1958,6 +1990,10 @@
  "Character_LooseCreep": {
   "seen": "2026-11-22",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/319fd08fb127a72b/renderimage_0.png"
+ },
+ "Character_LucidVibe": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b82e61469cb5366b/renderimage_0.png"
  },
  "Character_LuckySeven": {
   "seen": "2026-11-24",
@@ -2547,6 +2583,10 @@
   "seen": "2026-11-22",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9d577e4cf7da5753/renderimage_0.png"
  },
+ "Character_StairGummy": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/796f99c4fead1387/renderimage_0.png"
+ },
  "Character_StaticShades": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2d7d556889b34ca6/renderimage_0.png"
@@ -2826,6 +2866,10 @@
  "Character_WhimsyDelve": {
   "seen": "2026-12-16",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/93e07a3d37be3e69/renderimage_0.png"
+ },
+ "Character_WhistleSlogan": {
+  "seen": "2026-12-21",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e6ca6e4368137457/renderimage_0.png"
  },
  "Character_WingBath": {
   "seen": "2026-11-06",
