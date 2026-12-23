@@ -43,6 +43,14 @@
   "seen": "2026-12-22",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8fe47ae0dff83040/renderimage_0.png"
  },
+ "CID_048_Athena_Commando_F_HolidayGingerbread": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0aa19969ddd17304/renderimage_0.png"
+ },
+ "CID_049_Athena_Commando_M_HolidayGingerbread": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ec0d1274a56137af/renderimage_0.png"
+ },
  "CID_050_Athena_Commando_M_HolidayNutcracker": {
   "seen": "2026-12-17",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b3e6c75e6fee879d/renderimage_0.png"
@@ -359,6 +367,10 @@
   "seen": "2026-11-18",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8d1bacf83d7c6375/renderimage_0.png"
  },
+ "CID_364_Athena_Commando_F_SciOps": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/46bcfe8b4664ff73/renderimage_0.png"
+ },
  "CID_372_Athena_Commando_F_Pirate01": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/50dfe0ed4f655686/renderimage_0.png"
@@ -518,6 +530,14 @@
  "CID_550_Athena_Commando_M_YellowCamoC": {
   "seen": "2026-12-22",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/718488d662b2f243/renderimage_0.png"
+ },
+ "CID_576_Athena_Commando_M_CODSquadPlaid": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6f414617adf6b185/renderimage_0.png"
+ },
+ "CID_577_Athena_Commando_F_CODSquadPlaid": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7aafb8e8a046fece/renderimage_0.png"
  },
  "CID_580_Athena_Commando_M_CuddleTeamDark": {
   "seen": "2026-11-26",
@@ -1010,6 +1030,10 @@
  "CID_979_Athena_Commando_M_Snowboarder": {
   "seen": "2026-12-02",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b3d9098e706725e2/renderimage_0.png"
+ },
+ "CID_980_Athena_Commando_F_Elf": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1750cc959b6fcbd4/renderimage_0.png"
  },
  "CID_981_Athena_Commando_M_JonesyHoliday": {
   "seen": "2026-12-20",
@@ -1562,6 +1586,10 @@
  "Character_CoyoTear": {
   "seen": "2026-11-24",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e0ebb7db250e8f48/renderimage_0.png"
+ },
+ "Character_CrayonGush": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4ffde1bcf482f171/renderimage_0.png"
  },
  "Character_CreamDecoy": {
   "seen": "2026-11-30",
@@ -2462,6 +2490,10 @@
  "Character_RedOasisPomegranate": {
   "seen": "2026-12-15",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cce5dc36ee0a6224/renderimage_0.png"
+ },
+ "Character_RepsSlate": {
+  "seen": "2026-12-23",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/115c989d275868d4/renderimage_0.png"
  },
  "Character_RobustTorn": {
   "seen": "2026-11-19",
