@@ -135,6 +135,10 @@
   "seen": "2026-11-15",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8e677febeb465ac4/renderimage_0.png"
  },
+ "CID_093_Athena_Commando_M_Dinosaur": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/571056575242d718/renderimage_0.png"
+ },
  "CID_111_Athena_Commando_F_Robo": {
   "seen": "2026-12-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3916a4a9e67fef07/renderimage_0.png"
@@ -291,6 +295,10 @@
   "seen": "2026-12-20",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a4f50dd10c6f9a27/renderimage_0.png"
  },
+ "CID_280_Athena_Commando_M_Snowman": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1bf86551605f37ef/renderimage_0.png"
+ },
  "CID_298_Athena_Commando_F_IceMaiden": {
   "seen": "2026-12-16",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/50a5160075c224f5/renderimage_0.png"
@@ -346,6 +354,14 @@
  "CID_324_Athena_Commando_F_Barbarian": {
   "seen": "2026-12-17",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/acb883adc22b6f0b/renderimage_0.png"
+ },
+ "CID_325_Athena_Commando_M_WavyMan": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d874c74efc611867/renderimage_0.png"
+ },
+ "CID_326_Athena_Commando_F_WavyMan": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ad600b54905e7975/renderimage_0.png"
  },
  "CID_329_Athena_Commando_F_SnowNinja": {
   "seen": "2026-12-06",
@@ -1847,6 +1863,10 @@
   "seen": "2026-11-29",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ec315aad8d11b31f/renderimage_0.png"
  },
+ "Character_FaunaPike": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1f10a0382659bdb4/renderimage_0.png"
+ },
  "Character_FawnBell": {
   "seen": "2026-12-20",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dddaf4b4b495989d/renderimage_0.png"
@@ -2355,6 +2375,10 @@
   "seen": "2026-12-25",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bf715cf0d5138f3a/renderimage_0.png"
  },
+ "Character_NigiriNinja": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f81cb9aea9c6a937/renderimage_0.png"
+ },
  "Character_NinjaWarrior": {
   "seen": "2026-11-07",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bdecd93e38d47fde/renderimage_0.png"
@@ -2799,6 +2823,10 @@
   "seen": "2026-12-18",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/afd83b923754ec23/renderimage_0.png"
  },
+ "Character_SpireTend": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e9e474314657c670/renderimage_0.png"
+ },
  "Character_SplishSplash": {
   "seen": "2026-11-17",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cf1918833b56c7a4/renderimage_0.png"
@@ -3055,6 +3083,10 @@
   "seen": "2026-11-20",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e8333fdc8adedb35/renderimage_0.png"
  },
+ "Character_TwinkleBot": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/be1214678abecfe5/renderimage_0.png"
+ },
  "Character_TwinkleLoop": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/72e4366d3cf0dc83/renderimage_0.png"
@@ -3070,6 +3102,10 @@
  "Character_VanceGuard": {
   "seen": "2026-11-28",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5ff7e03d86b19c83/renderimage_0.png"
+ },
+ "Character_VealCadet": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6ad712076953751c/renderimage_0.png"
  },
  "Character_Veiled": {
   "seen": "2026-11-16",
@@ -3118,6 +3154,10 @@
  "Character_VoyagerCuboid": {
   "seen": "2026-11-11",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1f747876c2ec733a/renderimage_0.png"
+ },
+ "Character_WaningCacti": {
+  "seen": "2026-12-27",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4f80bfaac6d2b89d/renderimage_0.png"
  },
  "Character_WaterMolecules": {
   "seen": "2026-11-20",
