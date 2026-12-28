@@ -523,6 +523,10 @@
   "seen": "2026-12-15",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cefc0064a2d7dbc2/renderimage_0.png"
  },
+ "CID_499_Athena_Commando_F_AstronautEvil": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0febb17b68e202bb/renderimage_0.png"
+ },
  "CID_507_Athena_Commando_M_StarWalker": {
   "seen": "2026-12-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ffafcfcb437aebd4/renderimage_0.png"
@@ -1099,6 +1103,10 @@
   "seen": "2026-12-11",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/859cbf364d3a5b82/renderimage_0.png"
  },
+ "CID_974_Athena_Commando_F_StreetFashionHoliday": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/197844e17be65100/renderimage_0.png"
+ },
  "CID_978_Athena_Commando_M_FancyCandy": {
   "seen": "2026-12-24",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f692fe624a77b80d/renderimage_0.png"
@@ -1126,6 +1134,14 @@
  "CID_A_007_Athena_Commando_F_StreetFashionEclipse": {
   "seen": "2026-11-13",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3f2c28df282126b4/renderimage_0.png"
+ },
+ "CID_A_023_Athena_Commando_M_Skirmish_W1N7H": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/27b9a6604ffb2ead/renderimage_0.png"
+ },
+ "CID_A_024_Athena_Commando_F_Skirmish_QW2BQ": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/635683876f2701b3/renderimage_0.png"
  },
  "CID_A_028_Athena_Commando_F_AncientGladiator": {
   "seen": "2026-11-24",
@@ -1159,9 +1175,17 @@
   "seen": "2026-11-10",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bbcad8de963d0496/renderimage_0.png"
  },
+ "CID_A_079_Athena_Commando_M_RaptorKnight": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0e40442b9f8425d6/renderimage_0.png"
+ },
  "CID_A_094_Athena_Commando_F_Cavern_33LMC": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b1c43c6a2cb9cecd/renderimage_0.png"
+ },
+ "CID_A_117_Athena_Commando_F_Rockstar": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/baa317379037fb15/renderimage_0.png"
  },
  "CID_A_127_Athena_Commando_F_MechanicalEngineerSummer": {
   "seen": "2026-11-20",
@@ -1202,6 +1226,14 @@
  "CID_A_152_Athena_Commando_F_Musician": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7ccc2e0fb37d2b67/renderimage_0.png"
+ },
+ "CID_A_161_Athena_Commando_M_Quarrel_SLXQG": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b10c59dfc5eb1089/renderimage_0.png"
+ },
+ "CID_A_162_Athena_Commando_F_Quarrel_E5D63": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/373a0e6f4e1b252c/renderimage_0.png"
  },
  "CID_A_163_Athena_Commando_M_Stands": {
   "seen": "2026-11-06",
@@ -1318,6 +1350,14 @@
  "CID_A_379_Athena_Commando_F_VampireHunter": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/efcd6d3a1e6637ae/renderimage_0.png"
+ },
+ "CID_A_384_Athena_Commando_M_Rumble": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8087bf5ce44b3bea/renderimage_0.png"
+ },
+ "CID_A_385_Athena_Commando_F_Rumble": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8787bd64539442df/renderimage_0.png"
  },
  "CID_A_396_Athena_Commando_F_Raspberry": {
   "seen": "2026-11-16",
@@ -2419,6 +2459,10 @@
   "seen": "2026-11-30",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1ff9ec14bc097870/renderimage_0.png"
  },
+ "Character_OuchBonus": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bcd07501b7f52d2e/renderimage_0.png"
+ },
  "Character_OutletVerve": {
   "seen": "2026-11-12",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ee70aec3cbc9713d/renderimage_0.png"
@@ -2499,6 +2543,10 @@
   "seen": "2026-12-11",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9eca463703f18edb/renderimage_0.png"
  },
+ "Character_Photographer_Holiday": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a7bc6504d3acc803/renderimage_0.png"
+ },
  "Character_PileStripes": {
   "seen": "2026-11-27",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/beb11e44a21d9b4a/renderimage_0.png"
@@ -2558,6 +2606,10 @@
  "Character_ProngCling": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/51687a62bf279eae/renderimage_0.png"
+ },
+ "Character_PsychicAioli": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e50102cfafabc958/renderimage_0.png"
  },
  "Character_PuzzleShed": {
   "seen": "2026-11-06",
@@ -2630,6 +2682,10 @@
  "Character_RaveNeon": {
   "seen": "2026-11-06",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f58ff874a12acd33/renderimage_0.png"
+ },
+ "Character_RazorCurate": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3eae45f2572ae678/renderimage_0.png"
  },
  "Character_RebelTempo": {
   "seen": "2026-11-10",
@@ -3202,5 +3258,9 @@
  "Character_YamPowder": {
   "seen": "2026-11-17",
   "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/760f98a5d86117bb/renderimage_0.png"
+ },
+ "Character_ZoneOlive": {
+  "seen": "2026-12-28",
+  "url": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d5447630dff1854f/renderimage_0.png"
  }
 }
