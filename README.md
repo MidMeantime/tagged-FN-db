@@ -2,6 +2,8 @@
 
 **[midmeantime.github.io/tagged-FN-db](https://midmeantime.github.io/tagged-FN-db/)**
 
+> Currently not in active development. Auto pushes with the api still run but nothing is being auto-tagged cause everything post-infinite season kinda killed my love for the game so I ain't paying for it lol. Feel free to [contribute](#report-a-wrong-or-missing-tag) if you want. I'll make sure issue requests get accepted and stuff.
+
 Skin Finder is a searchable catalog of every Fortnite outfit and its styles, tagged by what they actually look like. Instead of searching by name, you can filter by hair, colors, accessories, headwear, art style, theme and more: "blonde, ponytail, sunglasses, cel-shaded", "anything with wings", or "every Slytherin style".
 
 The tags were written by an AI model (Claude Haiku) that looked at each outfit's image, and people correct them by hand over time. Expect some mistakes. If you spot one, you can [help fix it](#contributing).
@@ -160,7 +162,7 @@ site/                       the website
 .github/workflows/          deploy (daily + on push), tag (manual), recover (manual)
 ```
 
-## Maintaining
+<!-- ## Maintaining
 
 These need repository admin access.
 
@@ -171,7 +173,7 @@ These need repository admin access.
   - tells the model about each skin's corrections ("it does NOT have: hat"), so its new tags agree with them,
   - lists on the run's summary page any skin where the model still disagreed. The correction wins on the site either way, but that list shows where the vocabulary or prompt could use work.
 - **Tag fix issues:** `python scripts/issue_to_override.py 42` reads issue #42, compares its edited tag list with the skin's current tags on the live site, and adds or updates that skin's row in `data/overrides.csv`. Add `--dry-run` to preview, or `--verified` to mark the skin checked. It warns about tags that aren't in the vocabulary (usually typos). Commit with "Fixes #42" to close the issue.
-- **Actions → Recover tag batch** imports results from a batch whose `data/pending_batch.json` was lost (for example, a run cancelled before it saved). Give it the batch ID and the commit whose `data/tags.json` was current when the batch was submitted. It only imports if the rebuilt order checks out, so run it the same day.
+- **Actions → Recover tag batch** imports results from a batch whose `data/pending_batch.json` was lost (for example, a run cancelled before it saved). Give it the batch ID and the commit whose `data/tags.json` was current when the batch was submitted. It only imports if the rebuilt order checks out, so run it the same day. -->
 
 ## Credits
 
